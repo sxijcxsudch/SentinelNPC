@@ -135,7 +135,7 @@ This preview uses simple target selection and one update loop per NPC. Hearing, 
 
 ## Contributing
 
-See CONTRIBUTING.md for the development workflow. Any future project maintainer should review submissions and accurately describe adoption and usage. This source package is not published to any public repository.
+See CONTRIBUTING.md for the development workflow. Any future project maintainer should review submissions and accurately describe adoption and usage. This repository is the public source distribution of SentinelNPC.
 
 ## License
 
