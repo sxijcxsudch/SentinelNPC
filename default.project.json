@@ -1,0 +1,10 @@
+{
+  "name": "SentinelNPC",
+  "tree": {
+    "$className": "DataModel",
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "SentinelNPC": { "$path": "src/SentinelNPC" }
+    }
+  }
+}
